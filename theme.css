@@ -1,0 +1,14 @@
+/* Gallery Moussa - walnut, oxblood, old gilt under lamp light */
+:root{--scheme:dark;--bg:#1a100b;--bg2:#22150e;--card:#2a1b12;--line:rgba(222,182,110,.15);--line2:rgba(222,182,110,.32);--tx:#f7ead3;--tx2:#d9c6a8;--mut:#a8937a;--acc:#d9a94e;--acc2:#e4bb6b;--accTx:#1d1004;--btn:#d9a94e;--in:#1f130c;--glow:rgba(217,169,78,.12);--disp:'IM Fell English',serif;--dispAr:'Amiri',serif;--dispW:400;--r:3px;--rb:3px;--bqShade:rgba(20,10,4,.55)}
+em{font-style:italic}html[lang=ar] em{font-style:normal}html[lang=en] h1,html[lang=en] h2{letter-spacing:-.025em;line-height:1}html[lang=ar] h1,html[lang=ar] h2{line-height:1.35}
+html[lang=en] .hero h1{font-size:clamp(46px,6.6vw,112px)}html[lang=en] .head h2{font-size:clamp(34px,4.6vw,70px)}
+.marquee{background:#4a120f;border:0}.mq div{color:#f0d59c;font-family:var(--disp);font-style:italic;font-size:21px;text-transform:none;letter-spacing:0}html[lang=ar] .mq div{font-family:var(--dispAr);font-style:normal}
+.wall figure{border:6px solid #3a2415;outline:1px solid #a97b34;outline-offset:-5px}
+.gm-g{grid-template-columns:1.15fr 1fr}.gm-r{aspect-ratio:3/4;max-height:88vh;width:100%;border:10px solid #3a2415;outline:1px solid #a97b34;outline-offset:-7px;border-radius:0}
+.gm-z{position:absolute;inset:0;transform-origin:0 0;transition:transform 1.3s cubic-bezier(.6,.02,.2,1)}.gm-z img{width:100%;height:100%;object-fit:cover}
+.gm-h{position:absolute;width:44px;height:44px;margin:-22px;transition:opacity .4s}.gm-h:before{content:"";position:absolute;inset:14px;border-radius:50%;background:#ffe2a0;box-shadow:0 0 0 5px rgba(255,214,130,.28),0 0 22px 6px rgba(255,200,100,.7);animation:gmp 2.4s ease-in-out infinite}@keyframes gmp{50%{box-shadow:0 0 0 9px rgba(255,214,130,.12),0 0 30px 10px rgba(255,200,100,.45)}}.in .gm-h{opacity:0;pointer-events:none}
+.gm-b{position:absolute;bottom:18px;inset-inline-start:18px;background:rgba(20,10,4,.78);color:#f7ead3;border:1px solid #a97b34;z-index:3}
+.gm-c h3{font:400 clamp(26px,2.8vw,40px)/1.15 var(--dispAr)}html[lang=en] .gm-c h3{font-family:var(--disp)}.gm-c>p:not(.k-l){color:var(--tx2);min-height:1.6em}
+.gm-l{display:flex;flex-wrap:wrap;gap:4px 18px;border-block:1px solid var(--line);padding:12px 0}.gm-l button{color:var(--mut);font-size:15px;padding:8px 0;border-bottom:1px solid transparent}.gm-l button:hover,.gm-l .on{color:var(--acc2);border-color:currentColor}
+@media (max-width:1000px){.gm-g{grid-template-columns:1fr}}
+@media (max-width:600px){html[lang=en] .hero h1{font-size:46px!important}.gm-r{margin:0 -10px;width:auto}}
